@@ -1,0 +1,8 @@
+[2026-03-02 13:10:37] MODE: DECRYPT | SHIFT: 3
+INPUT:  python
+OUTPUT: mvqelk
+----------------------------------------
+[2026-03-02 13:10:50] MODE: ENCRYPT | SHIFT: 4
+INPUT:  hello
+OUTPUT: lipps
+----------------------------------------
